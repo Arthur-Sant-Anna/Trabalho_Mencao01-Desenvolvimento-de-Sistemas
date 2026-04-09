@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# SQLite database
+*.db
+instance/
+
+# Flask
+.flaskenv
+
+# OS
+.DS_Store
+Thumbs.db
