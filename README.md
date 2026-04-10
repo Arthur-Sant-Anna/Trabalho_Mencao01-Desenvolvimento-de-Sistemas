@@ -85,26 +85,19 @@ Consulta de logs:
 - `PUT /users/<id>`
 - `DELETE /users/<id>`
 
-### Tipos de recurso
+### Categorias
 - `POST /resource-types`
 - `GET /resource-types`
 - `GET /resource-types/<id>`
 - `PUT /resource-types/<id>`
 - `DELETE /resource-types/<id>`
 
-### Recursos
+### Lançamentos Financeiros
 - `POST /resources`
 - `GET /resources`
 - `GET /resources/<id>`
 - `PUT /resources/<id>`
 - `DELETE /resources/<id>`
-
-### Reservas
-- `POST /reservations`
-- `GET /reservations`
-- `GET /reservations/<id>`
-- `PUT /reservations/<id>`
-- `DELETE /reservations/<id>`
 
 ### Logs
 - `GET /logs`
